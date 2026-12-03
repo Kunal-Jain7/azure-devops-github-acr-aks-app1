@@ -1,19 +1,19 @@
-apiVersion : apps/v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: naksnginxapp 
+  name: aksnginxapp
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: naksnginxapp
+      app: aksnginxapp
   template:
     metadata:
       labels:
-        app: naksnginxapp 
+        app: aksnginxapp
     spec:
       containers:
-        - name: naksnginxapp 
-          image: aksdevopsacrdev.azurecr.io/naksnginxapp
-          ports:
-          - containerPort: 80
+      - name: aksnginxapp
+        image: aksdevopsacr.azurecr.io/custom2aksnginxapp1
+        ports:
+        - containerPort: 80
