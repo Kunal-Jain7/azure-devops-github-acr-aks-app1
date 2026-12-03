@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: aksnginxapp
-        image: aksdevopsacr.azurecr.io/custom2aksnginxapp1
+        image: aksdevopsacrdev.azurecr.io/aksnginxapp
         ports:
         - containerPort: 80
