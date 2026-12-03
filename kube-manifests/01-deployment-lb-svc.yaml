@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: app1-nginx-deployment
-  lables:
+  labels:
     app: app1-nginx
 spec:
   replicas: 1
